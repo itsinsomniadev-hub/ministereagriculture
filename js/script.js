@@ -98,7 +98,7 @@ function home(){
   <div class="g4" id="dm"></div>
   <div style="text-align:center;margin-top:24px"><a class="btn o" href="#/agriculture">Explorer les rubriques</a></div></section>
  <section class="s"><div class="sh"><h2>Dernières actualités</h2><a class="btn o" href="#/rural/avances">Voir les avancées</a></div>
-  <div class="news"><a class="feat" href="${f.u}" target="_blank" rel="noopener"><img class="ph" src="assets/logo.png" alt=""><div class="cat">${f.c}</div><h3>${f.t}</h3><p>${f.p}</p><div class="meta">${f.d}</div></a>
+  <div class="news"><a class="feat" href="${f.u}" target="_blank" rel="noopener"><img class="ph" src="assets/avi.jpg" alt=""><div class="cat">${f.c}</div><h3>${f.t}</h3><p>${f.p}</p><div class="meta">${f.d}</div></a>
   <div class="side">${rest.map(n=>`<a class="it" href="${n.u}" target="_blank" rel="noopener"><img class="ph" src="assets/logo.png" alt=""><div><div class="cat">${n.c}</div><h3>${n.t}</h3><div class="meta">${n.d}</div></div></a>`).join('')}</div></div></section>
  <section class="s"><div class="sh"><h2>Les 100 premiers jours en chiffres</h2></div>
   <div class="hl"><div class="quote"><div class="who"><img class="ph" src="assets/logo.png" alt=""><div><b>Plan Sectoriel Agricole</b><div class="meta">2026-2030</div></div></div>
