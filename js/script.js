@@ -92,7 +92,7 @@ function home(){
   <div><h1>Cultiver la souveraineté alimentaire du <span>Gabon</span></h1>
   <p>Agriculture, élevage et développement rural : découvrez les actions, les aides et les textes du ministère pour produire ce que nous mangeons.</p>
   <a class="btn" href="#/ministere/missions">Nos missions</a></div>
-  <div class="tiles"><img class="ph" src="assets/logo.png" alt=""><img class="ph" src="assets/logo.png" alt=""><img class="ph" src="assets/logo.png" alt=""></div></div>
+  <div class="tiles"><img class="ph" src="assets/agri.jpg" alt=""><img class="ph" src="assets/ecole.jpg" alt=""><img class="ph" src="assets/rural.jpg" alt=""></div></div>
  <section class="s"><div class="sh"><h2>Nos domaines d’action</h2></div>
   <div class="tabs" id="tb">${['Tout','Agriculture','Élevage','Développement rural','Textes juridiques'].map((t,i)=>`<button class="${i?'':'on'}">${t}</button>`).join('')}</div>
   <div class="g4" id="dm"></div>
