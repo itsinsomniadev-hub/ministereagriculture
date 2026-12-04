@@ -74,9 +74,26 @@ section.s{padding:48px 0}
 .hl{display:grid;grid-template-columns:1fr 1.2fr .8fr;gap:20px;align-items:stretch}
 .quote{padding-right:10px}
 .who{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.who .ph{width:44px;height:44px;border-radius:50%;padding:8px}
+.who .ph {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+  aspect-ratio: 1 / 1;
+  flex: 0 0 56px;
+  padding: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  overflow: hidden;
+}
 .stars{display:flex;gap:3px;margin:6px 0}.stars svg{width:15px;height:15px;fill:var(--gold)}
 .hl .ph{min-height:300px}
+.hl .who .ph {
+  width: 56px;
+  height: 56px;
+  min-height: 56px;
+  border-radius: 50%;
+}
 .play{position:relative;min-height:300px}.play .ph{position:absolute;inset:0;height:100%}.pb{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:var(--ink);display:grid;place-items:center}.pb svg{width:18px;height:18px;fill:#fff;margin-left:2px}
 
 /* Newsletter */
