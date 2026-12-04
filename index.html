@@ -171,7 +171,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 <a href="https://pouvoirsafrique.com/2018/05/21/le-fonds-africain-dinvestissement-agricole-appuie-le-gabon" target="_blank" rel="noopener">Pouvoirs d’Afrique</a> (cultures) ·
 <a href="https://union.sonapresse.com/fr/lambarene-une-trentaine-de-candidats-pour-apprendre-les-metiers-agricoles-oyem" target="_blank" rel="noopener">L’Union / Sonapresse</a> (formation agricole) ·
 <a href="https://gabon.un.org/fr/295163-produire-autrement-quand-les-femmes-rurales-r%C3%A9inventent-la-culture-du-manioc-et-de-la-banane" target="_blank" rel="noopener">Nations Unies au Gabon</a> (productrices rurales) ·
-<a href="https://directinfosgabon.com/fin-de-limportation-de-poulet-de-chair-un-marche-de-65-milliards-de-francs-a-conquerir/" target="_blank" rel="noopener">Direct Infos Gabon</a> (aviculture).
+<a href="https://directinfosgabon.com/fin-de-limportation-de-poulet-de-chair-un-marche-de-65-milliards-de-francs-a-conquerir/" target="_blank" rel="noopener">Direct Infos Gabon</a> (aviculture) · <a href="https://agriculture.gouv.ga/" target="_blank" rel="noopener">Ministère de l’Agriculture</a> (photos officielles des visites, réunions et formations).
 <p style="margin-top:6px">Les photographies sont chargées depuis leurs sites sources ; une connexion Internet est nécessaire. Leur réutilisation doit respecter les droits de leurs éditeurs.</p>
 </section>
 
@@ -197,9 +197,9 @@ const GR='https://www.gabonreview.com/', AA='https://fr.allafrica.com/stories/';
 /* ---------- Contenu ---------- */
 const NEWS=[
  {d:'19 nov. 2026',c:'Élevage',t:'Un premier lot de 37 600 poussins d’un jour réceptionné',p:'Le ministre Pacôme Kossy a réceptionné ce premier lot aux côtés du ministre de l’Intérieur, dans la dynamique de l’arrêt des importations de poulet de chair prévu en 2027.',u:AA+'202611210088.html'},
- {d:'11 nov. 2026',c:'Élevage',t:'Des kits vétérinaires pour 79 promoteurs avicoles',p:'',u:GR+'souverainete-alimentaire-des-kits-veterinaires-pour-79-promoteurs-avicoles/'},
- {d:'7 juil. 2026',c:'Agriculture',t:'Un programme de 5 millions de plants avec l’IITA',p:'',u:'https://www.capmad.com/article/gabon-pacome-kossy-lance-un-programme-de-5-millions-de-plants-pour-moderniser-lagriculture'},
- {d:'24 juin 2026',c:'Avis aux producteurs',t:'Mise en garde contre une fausse campagne de subventions',p:'',u:AA+'202606240177.html'}
+ {d:'11 nov. 2026',c:'Élevage',t:'Des kits vétérinaires pour 79 promoteurs avicoles',p:'',u:GR+'souverainete-alimentaire-des-kits-veterinaires-pour-79-promoteurs-avicoles/',img:'https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1'},
+ {d:'7 juil. 2026',c:'Agriculture',t:'Un programme de 5 millions de plants avec l’IITA',p:'',u:'https://www.capmad.com/article/gabon-pacome-kossy-lance-un-programme-de-5-millions-de-plants-pour-moderniser-lagriculture',img:'https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__0c3935a9-1da1-48ca-a140-9fa38f7ab589_php6jISUC.jpg'},
+ {d:'24 juin 2026',c:'Avis aux producteurs',t:'Mise en garde contre une fausse campagne de subventions',p:'',u:AA+'202606240177.html',img:'https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__3bacffc4-12db-49cb-8479-f795ee0ddab1_phpTWi5r2-1024x779.jpg'}
 ];
 const PAGES={
 ministere:{t:'Le Ministère',d:'Mise en œuvre de la politique du Gouvernement en matière d’agriculture, d’élevage et de développement rural, au service de la souveraineté alimentaire du Gabon.',secs:[
@@ -288,12 +288,12 @@ function home(){
   <div class="g4" id="dm"></div>
   <div style="text-align:center;margin-top:24px"><a class="btn o" href="#/agriculture">Explorer les rubriques</a></div></section>
  <section class="s"><div class="sh"><h2>Dernières actualités</h2><a class="btn o" href="#/rural/avances">Voir les avancées</a></div>
-  <div class="news"><a class="feat" href="${f.u}" target="_blank" rel="noopener"><img class="ph" src="https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1" alt=""><div class="cat">${f.c}</div><h3>${f.t}</h3><p>${f.p}</p><div class="meta">${f.d}</div></a>
-  <div class="side">${rest.map(n=>`<a class="it" href="${n.u}" target="_blank" rel="noopener"><img class="ph" src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt=""><div><div class="cat">${n.c}</div><h3>${n.t}</h3><div class="meta">${n.d}</div></div></a>`).join('')}</div></div></section>
+  <div class="news"><a class="feat" href="${f.u}" target="_blank" rel="noopener"><img class="ph" src="https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1" alt="Élevage avicole au Gabon"><div class="cat">${f.c}</div><h3>${f.t}</h3><p>${f.p}</p><div class="meta">${f.d}</div></a>
+  <div class="side">${rest.map(n=>`<a class="it" href="${n.u}" target="_blank" rel="noopener"><img class="ph" src="${n.img}" alt="${n.t}"><div><div class="cat">${n.c}</div><h3>${n.t}</h3><div class="meta">${n.d}</div></div></a>`).join('')}</div></div></section>
  <section class="s"><div class="sh"><h2>Les 100 premiers jours en chiffres</h2></div>
-  <div class="hl"><div class="quote"><div class="who"><img class="ph" src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt=""><div><b>Plan Sectoriel Agricole</b><div class="meta">2026-2030</div></div></div>
+  <div class="hl"><div class="quote"><div class="who"><img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__8f40eea4-0cd8-40eb-92b7-efc7ea558c6b_phprFmVXP-300x235.jpg" alt="Portrait du ministre Pacôme Kossy"><div><b>Plan Sectoriel Agricole</b><div class="meta">2026-2030</div></div></div>
    <div class="stars" aria-label="5 étoiles">${STAR.repeat(5)}</div><h3>98 % de réalisation</h3><p style="font-size:.85rem;margin:8px 0 16px">Dix projets avicoles lancés, 150 fermes retenues, 256 producteurs formés et 13 textes juridiques élaborés entre le 5 février et le 15 mai 2026.</p><a class="btn o" href="#/rural/avances">Voir toutes les avancées</a></div>
-  <img class="ph" src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt=""><div class="play"><img class="ph" src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt=""><span class="pb"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></span></div></div></section></div>`;
+  <img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__0c3935a9-1da1-48ca-a140-9fa38f7ab589_php6jISUC.jpg" alt="Visite de terrain agricole à Cocobeach"><div class="play"><img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__316295ae-fcd1-4082-b590-0eb1b6ecc046_phpDrwD8L.jpg" alt="Séance de formation agricole au Gabon"><span class="pb"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></span></div></div></section></div>`;
  const dm=$('#dm');
  const draw=k=>{dm.innerHTML=DOM.filter(d=>k==='Tout'||d.k===k).map(d=>`<a class="dest" href="#${d.u}"><img class="ph" src="${d.img}" alt="${d.h}"><h3>${d.h}</h3><p>${d.p}</p></a>`).join('')};
  draw('Tout');
