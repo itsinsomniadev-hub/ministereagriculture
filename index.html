@@ -3,365 +3,460 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Site du Ministère de l’Agriculture, de l’Élevage et du Développement rural de la République gabonaise.">
-<meta name="theme-color" content="#0f4a35">
+<meta name="description" content="Ministère de l’Agriculture, de l’Élevage et du Développement rural de la République gabonaise.">
+<meta name="theme-color" content="#17613b">
 <title>Ministère de l’Agriculture, de l’Élevage et du Développement rural – Gabon</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#121614;--mut:#5f6761;--bg:#fff;--soft:#eef1ee;--ph:#d3d9d4;--line:#dde2de;--g:#0f4a35;--g2:#0a3325;--gold:#f2c230;--r:14px}
+:root{
+  --ink:#17251e;--mut:#68766e;--bg:#fff;--soft:#f2f5f0;
+  --ph:#dce5dc;--line:#e1e8e1;--g:#17613b;--g2:#0c3e29;
+  --gold:#e9b936;--blue:#174b70;--r:12px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}button,input{font:inherit}
-.w{max-width:1160px;margin:0 auto;padding:0 24px}
-h1,h2,h3{line-height:1.15;font-weight:600;letter-spacing:-.015em}
-h1{font-size:clamp(2rem,4.6vw,3.2rem)}h2{font-size:clamp(1.5rem,2.6vw,2rem)}h3{font-size:1rem}
+img{max-width:100%}
+.w{max-width:1160px;margin:auto;padding:0 24px}
+h1,h2,h3,h4{line-height:1.18;font-weight:700;letter-spacing:-.025em}
+h1{font-size:clamp(2.1rem,4.8vw,3.7rem)}h2{font-size:clamp(1.55rem,2.8vw,2.15rem)}h3{font-size:1rem}
 p{color:var(--mut)}
-:focus-visible{outline:2px solid var(--g);outline-offset:3px}
-.btn{display:inline-block;background:var(--g);color:#fff;border:0;border-radius:999px;padding:11px 24px;font-size:.85rem;font-weight:500;cursor:pointer;transition:background .2s}
-.btn:hover{background:var(--g2)}
-.btn.o{background:#fff;color:var(--ink);border:1px solid var(--ink)}.btn.o:hover{background:var(--soft)}
-.ph{display:block;background:var(--ph);object-fit:cover;padding:0;border-radius:var(--r);width:100%}.image-missing{visibility:hidden}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--g);color:#fff;padding:10px 16px;border-radius:8px}
+.skip-link:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--g);color:#fff;border:0;border-radius:999px;padding:11px 23px;font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--g2);transform:translateY(-1px)}
+.btn.o{background:transparent;color:var(--g);border:1px solid var(--g)}
+.btn.o:hover{background:var(--soft)}
+.ph{display:block;width:100%;height:100%;object-fit:cover;background:var(--ph)}
 .mut{color:var(--mut)}
-
-/* En-tête */
-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:28px;height:64px}
-.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1rem}
-.logo img{height:44px;width:auto;display:block}
-nav.main{display:flex;gap:22px;margin-left:auto;font-size:.82rem}
-nav.main a{color:var(--mut);padding:6px 0;border-bottom:2px solid transparent}
-nav.main a:hover,nav.main a.on{color:var(--ink);border-color:var(--g)}
+/* Header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;min-height:72px}
+.logo{display:flex;align-items:center;flex-shrink:0}
+.logo img{height:48px;width:auto;max-width:180px;object-fit:contain}
+nav.main{display:flex;gap:20px;margin-left:auto;font-size:.82rem}
+nav.main a{color:var(--mut);padding:8px 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a.on{color:var(--g);border-color:var(--g)}
 .tools{display:flex;align-items:center;gap:12px}
-.ib{background:none;border:0;cursor:pointer;padding:6px;color:var(--ink)}.ib svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+.ib{background:none;border:0;cursor:pointer;padding:7px;color:var(--ink)}
+.ib svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
 .burger{display:none}
 .search{display:none;padding:0 0 14px}.search.open{display:block}
 .search input{width:100%;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
-
 /* Hero */
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:64px 0 48px;position:relative}
-.hero:before{content:"";position:absolute;right:-5%;top:0;width:60%;height:100%;background:radial-gradient(ellipse at 70% 40%,#e4eae5,transparent 70%);z-index:-1}
-.hero h1 span{color:#7b867f}
-.hero p{margin:20px 0 28px;max-width:440px;font-size:.92rem}
-.tiles{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:360px}
-.tiles .ph:first-child{grid-row:1/3;height:100%}.tiles .ph{height:100%}
-
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding:76px 0 60px;position:relative}
+.hero:before{content:"";position:absolute;right:-5%;top:0;width:60%;height:100%;background:radial-gradient(ellipse at 75% 40%,rgba(23,97,59,.13),transparent 70%);z-index:-1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--g);font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;margin-bottom:18px}
+.eyebrow:before{content:"";width:26px;height:2px;background:var(--gold)}
+.hero h1{max-width:590px;font-weight:800;letter-spacing:-.045em}
+.hero h1 span{color:var(--g)}
+.hero p{margin:20px 0 28px;max-width:470px;font-size:.96rem;line-height:1.8}
+.tiles{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:390px}
+.tiles img{border-radius:9px}
+.tiles img:first-child{grid-row:1/3}
 /* Sections */
-section.s{padding:48px 0}
-.sh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+section.s{padding:54px 0}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}
 .tabs{display:flex;gap:6px;margin-bottom:22px;overflow-x:auto;scrollbar-width:none;font-size:.82rem}
-.tabs button{background:none;border:0;padding:6px 14px;border-radius:999px;cursor:pointer;color:var(--mut);white-space:nowrap}
-.tabs button.on{background:var(--ink);color:#fff}
+.tabs button{background:none;border:0;padding:8px 15px;border-radius:999px;cursor:pointer;color:var(--mut);white-space:nowrap}
+.tabs button.on{background:var(--g);color:#fff}
 .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.dest .ph{aspect-ratio:3/4}
-.dest h3{margin-top:12px}.dest p{font-size:.8rem}
-.dest{display:block}.dest:hover h3{text-decoration:underline}
-
-/* Actualités */
+.dest{display:block;min-width:0;transition:transform .25s}
+.dest:hover{transform:translateY(-5px)}
+.dest .ph{aspect-ratio:3/4;border-radius:10px}
+.dest h3{margin-top:14px;font-size:1.05rem}.dest p{font-size:.82rem;line-height:1.7;margin-top:4px}
+/* News */
 .news{display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
-.feat .ph{aspect-ratio:16/9}
-.cat{font-size:.72rem;color:var(--mut);margin:14px 0 4px}
-.feat h3{font-size:1.15rem}.feat p{font-size:.85rem;margin-top:8px}
-.meta{font-size:.72rem;color:var(--mut);margin-top:6px}
-.side{display:flex;flex-direction:column;gap:20px}
+.feat .ph{aspect-ratio:16/9;border-radius:var(--r)}
+.cat{font-size:.72rem;color:var(--g);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin:14px 0 5px}
+.feat h3{font-size:1.2rem}.feat p{font-size:.86rem;margin-top:8px}
+.meta{font-size:.72rem;color:var(--mut);margin-top:7px}
+.side{display:flex;flex-direction:column;gap:18px}
 .it{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
-.it .ph{aspect-ratio:1;padding:14%}
-.it .cat{margin:0 0 3px}.it h3{font-size:.92rem}
-
-/* Avancées */
+.it .ph{aspect-ratio:1;border-radius:9px}.it .cat{margin:0 0 4px}.it h3{font-size:.92rem}
+/* Results */
 .hl{display:grid;grid-template-columns:1fr 1.2fr .8fr;gap:20px;align-items:stretch}
-.quote{padding-right:10px}
-.who{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.who .ph {
-  width: 56px;
-  height: 56px;
-  min-width: 56px;
-  min-height: 56px;
-  aspect-ratio: 1 / 1;
-  flex: 0 0 56px;
-  padding: 0;
-  border-radius: 50%;
-  object-fit: cover;
-  overflow: hidden;
-}
-.stars{display:flex;gap:3px;margin:6px 0}.stars svg{width:15px;height:15px;fill:var(--gold)}
-.hl .ph{min-height:300px}
-.hl .who .ph {
-  width: 56px;
-  height: 56px;
-  min-height: 56px;
-  border-radius: 50%;
-}
-.play{position:relative;min-height:300px}.play .ph{position:absolute;inset:0;height:100%}.pb{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:var(--ink);display:grid;place-items:center}.pb svg{width:18px;height:18px;fill:#fff;margin-left:2px}
-
+.quote{padding:12px 8px 12px 0}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.who .ph{width:56px;height:56px;flex:0 0 56px;border-radius:50%;object-fit:cover}
+.hl>.ph{min-height:300px;border-radius:var(--r)}
+.play{position:relative;min-height:300px}
+.play .ph{position:absolute;inset:0;border-radius:var(--r)}
+.pb{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:var(--g);display:grid;place-items:center;color:#fff}
+.pb svg{width:19px;height:19px;fill:#fff;margin-left:3px}
+.quote h3{margin:9px 0}.quote p{font-size:.85rem;margin:8px 0 18px}
 /* Newsletter */
-.nl{background:#9fa8a1;color:#fff;text-align:center;padding:64px 24px;margin-top:40px}
-.nl{background:linear-gradient(135deg,var(--g),var(--g2))}
-.nl h2{max-width:520px;margin:0 auto 22px}
+.nl{background:linear-gradient(115deg,#0c3e29 0%,#17613b 65%,#174b70 100%);color:#fff;text-align:center;padding:64px 24px;margin-top:38px}
+.nl h2{max-width:560px;margin:0 auto 22px;color:#fff}
+.nl p{color:rgba(255,255,255,.8);font-size:.85rem;margin-bottom:18px}
 .nl form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.nl input{width:min(320px,100%);padding:11px 18px;border-radius:999px;border:0}
-.nl .btn{background:#000}.nl small{display:block;margin-top:16px;opacity:.85;font-size:.72rem}
-
-/* Pages internes */
-.ph-head{padding:56px 0 24px}.ph-head p{max-width:600px;margin-top:14px}
+.nl input{width:min(320px,100%);padding:12px 18px;border-radius:999px;border:0}
+.nl .btn{background:var(--gold);color:var(--ink)}.nl .btn:hover{background:#f5d16a}
+.nl small{display:block;margin-top:16px;opacity:.85;font-size:.72rem}
+/* Internal pages */
+.ph-head{padding:58px 0 25px}
+.ph-head p{max-width:700px;margin-top:14px;line-height:1.8}
 .pills{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 8px}
-.pills a{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:.82rem}
-.pills a:hover{background:var(--ink);color:#fff}
-.sec{padding:40px 0;border-top:1px solid var(--line)}
-.sec>p{max-width:720px;margin:10px 0 22px}
-.card{background:var(--soft);border-radius:var(--r);padding:20px}
-.card .tag{font-size:.7rem;color:var(--g);font-weight:600;margin-bottom:6px}
-.card h3{margin-bottom:6px}.card p{font-size:.85rem}
-.card a{display:inline-block;margin-top:10px;font-size:.8rem;font-weight:600;color:var(--g)}
-.stat b{display:block;font-size:2rem;font-weight:600;color:var(--g);line-height:1}
+.pills a{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.8rem}
+.pills a:hover{background:var(--g);border-color:var(--g);color:#fff}
+.sec{padding:42px 0;border-top:1px solid var(--line);scroll-margin-top:90px}
+.sec>p{max-width:760px;margin:10px 0 22px}
+.section-visual{position:relative;height:270px;margin:22px 0;overflow:hidden;border-radius:var(--r);background:var(--soft)}
+.section-visual img{width:100%;height:100%;object-fit:cover;display:block}
+.section-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,62,41,.68),transparent 75%)}
+.section-visual span{position:absolute;z-index:2;left:30px;bottom:24px;color:#fff;font-size:1.5rem;font-weight:700}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:20px;overflow:hidden}
+.card .tag{font-size:.7rem;color:var(--g);font-weight:700;margin-bottom:7px}
+.card h3{margin-bottom:8px}.card p{font-size:.85rem;line-height:1.7}
+.card a{display:inline-block;margin-top:12px;font-size:.8rem;font-weight:700;color:var(--g)}
+.stat b{display:block;font-size:2rem;font-weight:800;color:var(--g);line-height:1.1;margin-bottom:8px}
 .stat span{font-size:.8rem;color:var(--mut)}
-.card a svg{width:13px;height:13px;vertical-align:-2px;margin-left:4px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.note{margin-top:18px;border-left:3px solid var(--gold);padding:10px 16px;background:#fffaf0;font-size:.85rem;border-radius:0 8px 8px 0}
-
-/* Pied de page */
-footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 0;margin-top:0}
+.note{margin-top:18px;border-left:3px solid var(--gold);padding:12px 16px;background:#fff9e9;font-size:.85rem;border-radius:0 8px 8px 0;color:var(--ink)}
+/* Footer */
+footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 0}
 .fg{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:30px;padding-bottom:36px}
-.fg h4{font-size:.82rem;margin-bottom:12px}.fg a{display:block;font-size:.78rem;color:var(--mut);margin-bottom:8px}.fg a:hover{color:var(--ink)}
-.soc{display:flex;gap:8px;margin-top:14px}.soc a{width:30px;height:30px;border-radius:8px;background:var(--ink);display:grid;place-items:center;margin:0}.soc svg{width:15px;height:15px;fill:#fff}
-.fb{background:var(--ink);color:#bbb;font-size:.7rem;padding:12px 0}
-
-/* Mobile */
-@media(max-width:860px){
+.fg h4{font-size:.82rem;margin-bottom:12px}
+.fg a{display:block;font-size:.78rem;color:var(--mut);margin-bottom:8px}
+.fg a:hover{color:var(--g)}
+.fg .logo{display:inline-flex}
+.soc{display:flex;gap:8px;margin-top:14px}
+.soc a{width:32px;height:32px;border-radius:8px;background:var(--g);display:grid;place-items:center;margin:0}
+.soc svg{width:15px;height:15px;fill:#fff}
+.fb{background:var(--g2);color:#d6e3d9;font-size:.7rem;padding:13px 0}
+.credits{padding:20px 24px 28px;font-size:.72rem;color:var(--mut)}
+.credits a{text-decoration:underline;text-underline-offset:2px}
+/* Responsive */
+@media(max-width:900px){
  .w{padding:0 18px}
- nav.main{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 18px 16px;border-bottom:1px solid var(--line);margin:0}
+ nav.main{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 18px 16px;border-bottom:1px solid var(--line);margin:0}
  nav.main.open{display:flex}nav.main a{padding:12px 0;border-bottom:1px solid var(--line)}
  .burger{display:block}.tools{margin-left:auto}
- .hero{grid-template-columns:1fr;padding:36px 0 24px;gap:24px}
- .tiles{height:280px}
- .hero .btn{display:block;text-align:center;width:max-content;margin:0 auto}
- .g4,.g3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-right:-18px;padding-right:18px;scrollbar-width:none}
+ .hero{grid-template-columns:1fr;padding:42px 0 28px;gap:26px}
+ .tiles{height:300px}
+ .hero .btn{width:max-content}
+ .g4,.g3:not(.static){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-right:-18px;padding-right:18px;scrollbar-width:none}
  .g4>*{flex:0 0 78%;scroll-snap-align:start}
- .g3.static{display:grid;grid-template-columns:1fr;overflow:visible;margin:0;padding:0}
- .g3.static>*{flex:none}
+ .g3:not(.static)>*{flex:0 0 78%;scroll-snap-align:start}
+ .g3.static{grid-template-columns:1fr}
  .news,.hl,.fg{grid-template-columns:1fr}
  .it{grid-template-columns:96px 1fr}
- .sh .btn{margin:0 auto}
- .hl .ph,.play{min-height:220px}
+ .hl>.ph,.play{min-height:220px}
  .fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/3}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-
-
-/* Accessibilité */
-.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--g);color:#fff;padding:10px 16px;border-radius:8px}
-.skip-link:focus{top:12px}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-
+@media(max-width:520px){
+ .bar{min-height:66px}.logo img{height:42px}
+ nav.main{top:66px}
+ .tools>.btn{display:none}
+ .tiles{height:250px}
+ .sh .btn{margin:0}
+ .section-visual{height:190px}
+ .section-visual span{left:18px;bottom:18px;font-size:1.2rem}
+ .fg{gap:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#app">Aller au contenu principal</a>
 <header>
-  <div class="w">
-    <div class="bar">
-      <a class="logo" href="#/" aria-label="Accueil – Ministère de l’Agriculture, de l’Élevage et du Développement rural"><img src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt="Logo du ministère"></a>
-      <nav class="main" id="nav" aria-label="Navigation principale"></nav>
-      <div class="tools">
-        <button class="ib" id="sb" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button>
-        <a class="btn" href="#/ministere" style="padding:8px 18px">Contact</a>
-        <button class="ib burger" id="bg" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      </div>
-    </div>
-    <div class="search" id="sr"><input id="si" type="search" placeholder="Rechercher : poulet, ENDR, aides, lois…" aria-label="Rechercher"></div>
+ <div class="w">
+  <div class="bar">
+   <a class="logo" href="#/" aria-label="Accueil du ministère"><img src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt="Sceau de la République gabonaise"></a>
+   <nav class="main" id="nav" aria-label="Navigation principale"></nav>
+   <div class="tools">
+    <button class="ib" id="sb" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button>
+    <a class="btn" href="#/ministere">Contact</a>
+    <button class="ib burger" id="bg" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+   </div>
   </div>
+  <div class="search" id="sr"><input id="si" type="search" placeholder="Rechercher : poulet, ENDR, aides, lois…" aria-label="Rechercher dans le site"></div>
+ </div>
 </header>
 
 <main id="app" tabindex="-1"></main>
 
 <section class="nl">
-  <h2>Recevez les actualités du ministère directement dans votre boîte mail</h2>
-  <form id="nlf"><input type="email" required placeholder="Votre adresse e-mail" aria-label="E-mail"><button class="btn">S’abonner</button></form>
-  <small id="nlm">Vous recevrez nos communiqués, appels à candidatures et avis aux producteurs.</small>
+ <h2>Suivez l’actualité agricole du Gabon</h2>
+ <p>Recevez les communiqués, appels à candidatures et avis destinés aux producteurs.</p>
+ <form id="nlf"><input type="email" required placeholder="Votre adresse e-mail" aria-label="Adresse e-mail"><button class="btn">S’abonner</button></form>
+ <small id="nlm">Inscription de démonstration : aucun e-mail ne sera envoyé.</small>
 </section>
 
-
-<section class="w" style="padding:18px 24px 28px;font-size:.72rem;color:var(--mut)">
-<strong>Crédits photographiques :</strong>
-<a href="https://agriculture.gouv.ga/" target="_blank" rel="noopener">Ministère de l’Agriculture du Gabon</a> (sceau officiel) ·
-<a href="https://pouvoirsafrique.com/2018/05/21/le-fonds-africain-dinvestissement-agricole-appuie-le-gabon" target="_blank" rel="noopener">Pouvoirs d’Afrique</a> (cultures) ·
-<a href="https://union.sonapresse.com/fr/lambarene-une-trentaine-de-candidats-pour-apprendre-les-metiers-agricoles-oyem" target="_blank" rel="noopener">L’Union / Sonapresse</a> (formation agricole) ·
-<a href="https://gabon.un.org/fr/295163-produire-autrement-quand-les-femmes-rurales-r%C3%A9inventent-la-culture-du-manioc-et-de-la-banane" target="_blank" rel="noopener">Nations Unies au Gabon</a> (productrices rurales) ·
-<a href="https://directinfosgabon.com/fin-de-limportation-de-poulet-de-chair-un-marche-de-65-milliards-de-francs-a-conquerir/" target="_blank" rel="noopener">Direct Infos Gabon</a> (aviculture) · <a href="https://agriculture.gouv.ga/" target="_blank" rel="noopener">Ministère de l’Agriculture</a> (photos officielles des visites, réunions et formations).
-<p style="margin-top:6px">Les photographies sont chargées depuis leurs sites sources ; une connexion Internet est nécessaire. Leur réutilisation doit respecter les droits de leurs éditeurs.</p>
+<section class="w credits">
+ <strong>Crédits photographiques :</strong>
+ <a href="https://agriculture.gouv.ga/" target="_blank" rel="noopener">Ministère de l’Agriculture du Gabon</a> ·
+ <a href="https://pouvoirsafrique.com/2018/05/21/le-fonds-africain-dinvestissement-agricole-appuie-le-gabon" target="_blank" rel="noopener">Pouvoirs d’Afrique</a> ·
+ <a href="https://union.sonapresse.com/fr/lambarene-une-trentaine-de-candidats-pour-apprendre-les-metiers-agricoles-oyem" target="_blank" rel="noopener">L’Union / Sonapresse</a> ·
+ <a href="https://gabon.un.org/fr/295163-produire-autrement-quand-les-femmes-rurales-r%C3%A9inventent-la-culture-du-manioc-et-de-la-banane" target="_blank" rel="noopener">Nations Unies au Gabon</a>.
+ <p style="margin-top:6px">Les images externes nécessitent une connexion Internet. Vérifiez les droits de réutilisation avant toute publication.</p>
 </section>
 
 <footer>
-  <div class="w fg">
-    <div><a class="logo" href="#/" aria-label="Accueil"><img src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt="Logo du ministère"></a>
-      <p style="font-size:.78rem;margin-top:12px;max-width:260px">Ministère de l’Agriculture, de l’Élevage et du Développement rural. République gabonaise, Libreville.</p>
-      <div class="soc"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h2V5h-2.500C11.300 5 10 6.400 10 8.500V10H8v3h2v6h3v-6h2.200l.5-3H13V8.700c0-.5.200-.7 1-.7z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.500 9h-3v9h3zM5 4.500a1.700 1.700 0 100 3.400 1.700 1.700 0 000-3.400zM20 18v-5c0-2.400-1.300-3.800-3.300-3.800-1.500 0-2.200.8-2.600 1.400V9h-3v9h3v-5c0-1.300.7-2 1.700-2s1.600.7 1.600 2v5z"/></svg></a><a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4.500 3.500h4.200l4.200 5.700 5-5.700h2l-6.100 7 6.600 9.500h-4.200l-4.500-6.200-5.400 6.200h-2l6.500-7.500z"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 00-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 002.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 001.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 001.800-1.800C22 15.200 22 12 22 12s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a></div></div>
-    <div><h4>Le ministère</h4><a href="#/ministere/siege">Siège</a><a href="#/ministere/missions">Missions</a><a href="#/textes">Textes juridiques</a></div>
-    <div><h4>Nos secteurs</h4><a href="#/agriculture">Agriculture</a><a href="#/elevage">Élevage</a><a href="#/rural">Développement rural</a></div>
-    <div><h4>Ressources</h4><a href="#/textes/etudes">Études et sondages</a><a href="#/agriculture/aides">Aides gouvernementales</a><a href="#/rural/endr">Concours ENDR</a></div>
+ <div class="w fg">
+  <div>
+   <a class="logo" href="#/" aria-label="Accueil"><img src="https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png" alt="Sceau de la République gabonaise"></a>
+   <p style="font-size:.78rem;margin-top:12px;max-width:270px">Ministère de l’Agriculture, de l’Élevage et du Développement rural. République gabonaise, Libreville.</p>
+   <div class="soc">
+    <a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h2V5h-2.5C11.3 5 10 6.4 10 8.5V10H8v3h2v6h3v-6h2.2l.5-3H13V8.7c0-.5.2-.7 1-.7z"/></svg></a>
+    <a href="https://www.linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.5 9h-3v9h3zM5 4.5a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zM20 18v-5c0-2.4-1.3-3.8-3.3-3.8-1.5 0-2.2.8-2.6 1.4V9h-3v9h3v-5c0-1.3.7-2 1.7-2s1.6.7 1.6 2v5z"/></svg></a>
+    <a href="https://x.com/" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4.5 3.5h4.2l4.2 5.7 5-5.7h2l-6.1 7 6.6 9.5h-4.2l-4.5-6.2-5.4 6.2h-2l6.5-7.5z"/></svg></a>
+   </div>
   </div>
-  <div class="fb"><div class="w">© 2026 ECHO refonte de site web. Tous droits réservés.</div></div>
+  <div><h4>Le ministère</h4><a href="#/ministere/siege">Siège</a><a href="#/ministere/missions">Missions</a><a href="#/textes">Textes juridiques</a></div>
+  <div><h4>Nos secteurs</h4><a href="#/agriculture">Agriculture</a><a href="#/elevage">Élevage</a><a href="#/rural">Développement rural</a></div>
+  <div><h4>Ressources</h4><a href="#/textes/etudes">Études et sondages</a><a href="#/agriculture/aides">Aides gouvernementales</a><a href="#/rural/endr">Concours ENDR</a></div>
+ </div>
+ <div class="fb"><div class="w">© 2026 — Proposition de refonte réalisée par ECHO. Tous droits réservés.</div></div>
 </footer>
 
 <script>
-/* Logo : remplacez par le chemin de votre image, ex. 'assets/logo.png' */
 const LOGO='https://agriculture.gouv.ga/wp-content/themes/gouv_official_theme_v3.3/assets/images/defaults/sceau_gabon.png';
-document.querySelectorAll('.logo img').forEach(i=>i.src=LOGO);
+document.querySelectorAll('.logo img').forEach(img=>img.src=LOGO);
 const ARROW='<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const STAR='<svg viewBox="0 0 24 24"><path d="M12 2.500l2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/></svg>';
-const GR='https://www.gabonreview.com/', AA='https://fr.allafrica.com/stories/';
-/* ---------- Contenu ---------- */
+const GR='https://www.gabonreview.com/';
+const AA='https://fr.allafrica.com/stories/';
+
 const NEWS=[
- {d:'19 nov. 2026',c:'Élevage',t:'Un premier lot de 37 600 poussins d’un jour réceptionné',p:'Le ministre Pacôme Kossy a réceptionné ce premier lot aux côtés du ministre de l’Intérieur, dans la dynamique de l’arrêt des importations de poulet de chair prévu en 2027.',u:AA+'202611210088.html'},
- {d:'11 nov. 2026',c:'Élevage',t:'Des kits vétérinaires pour 79 promoteurs avicoles',p:'',u:GR+'souverainete-alimentaire-des-kits-veterinaires-pour-79-promoteurs-avicoles/',img:'https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1'},
- {d:'7 juil. 2026',c:'Agriculture',t:'Un programme de 5 millions de plants avec l’IITA',p:'',u:'https://www.capmad.com/article/gabon-pacome-kossy-lance-un-programme-de-5-millions-de-plants-pour-moderniser-lagriculture',img:'https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__0c3935a9-1da1-48ca-a140-9fa38f7ab589_php6jISUC.jpg'},
- {d:'24 juin 2026',c:'Avis aux producteurs',t:'Mise en garde contre une fausse campagne de subventions',p:'',u:AA+'202606240177.html',img:'https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__3bacffc4-12db-49cb-8479-f795ee0ddab1_phpTWi5r2-1024x779.jpg'}
+ {d:'19 nov. 2026',c:'Élevage',t:'Un premier lot de 37 600 poussins d’un jour réceptionné',p:'Le ministre Pacôme Kossy a réceptionné ce premier lot dans la dynamique de l’arrêt des importations de poulet de chair prévu en 2027.',u:AA+'202611210088.html',img:'https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1'},
+ {d:'11 nov. 2026',c:'Élevage',t:'Des kits vétérinaires pour 79 promoteurs avicoles',p:'Un appui destiné à renforcer les capacités sanitaires des exploitations avicoles.',u:GR+'souverainete-alimentaire-des-kits-veterinaires-pour-79-promoteurs-avicoles/',img:'https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1'},
+ {d:'7 juil. 2026',c:'Agriculture',t:'Un programme de 5 millions de plants avec l’IITA',p:'Un programme annoncé pour moderniser et développer la production agricole.',u:'https://www.capmad.com/article/gabon-pacome-kossy-lance-un-programme-de-5-millions-de-plants-pour-moderniser-lagriculture',img:'https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__0c3935a9-1da1-48ca-a140-9fa38f7ab589_php6jISUC.jpg'},
+ {d:'24 juin 2026',c:'Avis aux producteurs',t:'Mise en garde contre une fausse campagne de subventions',p:'Le ministère appelle les producteurs à vérifier les annonces avant toute démarche.',u:AA+'202606240177.html',img:'https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__3bacffc4-12db-49cb-8479-f795ee0ddab1_phpTWi5r2-1024x779.jpg'}
 ];
+
 const PAGES={
-ministere:{t:'Le Ministère',d:'Mise en œuvre de la politique du Gouvernement en matière d’agriculture, d’élevage et de développement rural, au service de la souveraineté alimentaire du Gabon.',secs:[
- {id:'siege',t:'Siège',p:'Le siège du ministère est situé à Libreville. Le département déploie aussi des directions provinciales : celle de Gamba (département de Ndougou) fait l’objet d’un chantier de construction de son futur siège.',cards:[
-  {h:'Cabinet du ministre',p:'Le ministre est Pacôme Kossy, en fonction depuis février 2026.'},
-  {h:'Directions générales',p:'Dont la Direction générale de l’Élevage, dirigée par Jean-Jack Mouyabi.'},
-  {h:'Organismes rattachés',p:'ADAG (Agence de Développement Agricole du Gabon), Agropag (Société agropastorale du Gabon) et ENDR (École Nationale de Développement Rural, à Oyem).'}],
-  note:'Adresse postale, téléphone et e-mail officiels : à compléter avec les coordonnées du ministère.'},
- {id:'missions',t:'Missions',p:'Le ministère conduit la relance de la production nationale et pilote la stratégie de souveraineté alimentaire. Cinq grands axes ont structuré ses 100 premiers jours (5 février – 15 mai 2026).',cards:[
-  {tag:'Axe 1',h:'Souveraineté alimentaire',p:'Relance de la filière avicole et préparation de l’arrêt des importations de poulet de chair.'},
-  {tag:'Axe 2',h:'Filières et transformation',p:'Plan sectoriel agricole 2026-2030 et unités locales de transformation, dont le manioc.'},
-  {tag:'Axe 3',h:'Développement rural',p:'Appui aux initiatives économiques des femmes et des jeunes en milieu rural et périurbain.'},
-  {tag:'Axe 4',h:'Santé animale',p:'Renforcement vétérinaire, biosécurité et audit des fermes avicoles prioritaires.'},
-  {tag:'Axe 5',h:'Formation et réformes',p:'Formation des producteurs et des agents publics, et chantier de réformes juridiques.'}],
-  stats:[['98 %','taux de réalisation des 100 premiers jours'],['10','projets avicoles lancés avec 5 partenaires'],['150','fermes avicoles locales retenues'],['256','producteurs formés']]}]},
-textes:{t:'Textes juridiques',d:'Les lois, ordonnances, décrets et études qui encadrent l’action du ministère.',secs:[
- {id:'lois',t:'Lois et arrêtés',p:'Principaux textes et réformes récents. Les archives officielles sont consultables sur la base FAOLEX.',cards:[
-  {tag:'Loi',h:'Loi n° 032/2024 du 30 janvier 2025',p:'Ratifie l’ordonnance n° 0013/PT/MAEP du 31 août 2024 créant la SAEG.'},
-  {tag:'Conseil des ministres · 26 février 2026',h:'Suppression de la SAEG, création d’Agropag',p:'Un décret supprime la SAEG, une ordonnance crée la Société agropastorale du Gabon et un décret approuve ses statuts.'},
-  {tag:'Plan',h:'POUFA',p:'Le Plan Opérationnel d’Urgence de la Filière Avicole a été adopté en Conseil des ministres le 26 février 2026.'},
-  {tag:'Réformes',h:'13 textes en préparation',p:'Foncier agricole, organisation des filières, biosécurité, financement agricole, politique semencière animale. Sept textes sont transmis au Secrétariat général du gouvernement.'},
-  {tag:'Stratégie 2026-2030',h:'Chasse et commerce de viande de brousse',p:'Le Conseil des ministres a chargé les ministères sectoriels, dont l’Agriculture, de la traduire en actions concrètes.'}],
-  link:['Consulter FAOLEX','https://faolex.fao.org']},
- {id:'etudes',t:'Études et sondages',p:'Données et documents de référence sur lesquels s’appuie la politique agricole.',cards:[
-  {tag:'FAO · Ministère de l’Économie',h:'Enquête de Production Végétale et Animale (EPVA)',p:'54,85 % des ménages agricoles vivent en milieu urbain. Les femmes représentent 77,6 % des exploitants en agriculture vivrière. Sur 3 467 éleveurs, 30,82 % sont des femmes.'},
-  {tag:'2026-2030',h:'Plan sectoriel agricole',p:'Fondé sur le principe « Produire ce que nous mangeons », avec quatre piliers : productions végétales, animales, maraîchères et horticoles.'},
-  {tag:'Mai 2026',h:'Bilan des 100 premiers jours',p:'Rapport d’activité du ministère du 5 février au 15 mai 2026.',a:['Lire le rapport','https://directinfosgabon.com/wp-content/uploads/2026/05/Bilan-des-100-premiers-jours-2026_VF1-du-15-mai-2026.pdf']},
-  {tag:'2024',h:'Laboratoires de sols et SIG de l’ADAG',p:'Inaugurés pour optimiser l’utilisation des terres agricoles.'}]}]},
-agriculture:{t:'Agriculture',d:'Produire ce que nous mangeons : cultures vivrières, maraîchage, vergers et transformation locale.',secs:[
- {id:'secteurs',t:'Secteurs',p:'Le Plan sectoriel agricole 2026-2030 prévoit quatre agropoles régionaux et deux programmes structurants pour les fruits et le maraîchage.',cards:[
-  {h:'Manioc, maïs et soja',p:'Dix coopératives accompagnées pour des unités de transformation du manioc ; formation aux cultures de maïs et soja. Le site d’Oyem est dédié notamment au manioc et au maïs.'},
-  {h:'Maraîchage et horticulture',p:'Programme « Une Commune, Une Ceinture Verte » pour le maraîchage périurbain.'},
-  {h:'Vergers',p:'Programme « Un Département, Un Verger » pour renforcer la production fruitière.'},
-  {h:'Matériel végétal',p:'Programme de 5 millions de plants présenté le 7 juillet 2026 avec l’IITA. Le pôle de Ndendé couvre céréales, élevage et transformation.'}]},
- {id:'concours',t:'Concours',p:'Concours et appels à candidatures ouverts par le ministère.',cards:[
-  {tag:'Formation',h:'Concours d’entrée à l’ENDR',p:'Épreuves écrites organisées simultanément dans les neuf capitales provinciales.',a:['Voir la page ENDR','#/rural/endr']},
-  {tag:'Appel à manifestation d’intérêt',h:'150 fermes avicoles locales',p:'Sélection des exploitations bénéficiaires du POUFA dans les neuf provinces.',a:['Voir la page Élevage','#/elevage/concours']}]},
- {id:'aides',t:'Aides gouvernementales',p:'Appuis techniques, matériels et financiers aux producteurs, coopératives et jeunes entrepreneurs agricoles.',cards:[
-  {h:'Programme IBSA – PNUD',p:'97 exploitations ont reçu équipements, semences améliorées et formations techniques (fonds Inde, Brésil, Afrique du Sud).'},
-  {h:'Équipement des coopératives',p:'Équipements motorisés et appui à la commercialisation pour les unités de transformation du manioc.'},
-  {h:'Appui financier à l’entrepreneuriat agricole',p:'Exemple : 360 millions de FCFA pour renforcer les capacités de production de la ferme BTF Farming.'}],
-  note:'Attention aux fausses annonces : le ministère a mis en garde contre un faux document de subventions circulant sur les réseaux sociaux. Vérifiez toute information sur ses canaux officiels.'}]},
-elevage:{t:'Élevage',d:'Relance des filières avicole, porcine et bovine, appui aux éleveurs et renforcement de la santé animale.',secs:[
- {id:'secteurs',t:'Secteurs',p:'Le Gabon prévoit l’arrêt des importations de poulet de chair à compter du 1er janvier 2027.',cards:[
-  {tag:'Avicole',h:'Poulet de chair',p:'Dix projets lancés avec cinq partenaires, soit près de 775 milliards de FCFA d’investissements privés annoncés, pour environ 130 000 tonnes à terme et 100 000 emplois.'},
-  {tag:'Porcin',h:'Filière porcine',p:'Un projet de 16 milliards de FCFA vise à structurer la production, la transformation et la distribution de viande porcine.'},
-  {tag:'Bovin',h:'Cheptel bovin',p:'1 000 bœufs importés du Brésil sont accueillis au ranch de Ndendé pour relancer la filière.'},
-  {tag:'Santé animale',h:'Vétérinaires et biosécurité',p:'Deux vétérinaires affectés (Estuaire, Haut-Ogooué) et audit de 30 fermes avicoles prioritaires.'}]},
- {id:'concours',t:'Concours',p:'L’appel à manifestation d’intérêt du POUFA a permis de retenir 150 fermes avicoles locales dans les neuf provinces, soit le double de l’objectif initial de 75.',cards:[
-  {tag:'Appel à manifestation d’intérêt',h:'Sélection des 150 fermes',p:'Lancé en mars 2026 dans le cadre du POUFA, il fait émerger des champions nationaux de la filière.',a:['Lire l’annonce',AA+'202603190424.html']}]},
- {id:'aides',t:'Aides gouvernementales',p:'Les fermes sélectionnées bénéficient d’un appui de l’État.',cards:[
-  {h:'Bâtiments d’élevage équipés',p:'Construction ou extension de bâtiments modernes accueillant jusqu’à 3 000 poulets de chair chacun.'},
-  {h:'Kits vétérinaires',p:'Remis le 11 novembre 2026 à 79 éleveurs dans huit provinces (première phase).'},
-  {h:'Intrants et poussins',p:'Cahier des charges signé le 6 août avec la CEAG pour approvisionner les éleveurs ; un premier lot de 37 600 poussins reçu le 19 novembre.'}]}]},
-rural:{t:'Développement rural',d:'Former, équiper et accompagner les femmes, les jeunes et les coopératives du monde rural.',secs:[
- {id:'endr',t:'École Nationale de Développement Rural',p:'L’ENDR, située à Oyem, forme aux métiers de l’agriculture et de l’entrepreneuriat agricole. Son concours d’entrée se déroule simultanément dans les neuf capitales provinciales.',cards:[
-  {h:'Admission',p:'Concours écrit national, avec une transparence d’évaluation exigée par le Gouvernement.'},
-  {h:'Parité',p:'Le ministre a salué les jeunes filles candidates qui choisissent les métiers agricoles.'}]},
- {id:'avances',t:'Avancées',p:'Résultats des 100 premiers jours et chantiers en cours.',stats:[['97','exploitations équipées via IBSA'],['256','producteurs formés'],['72','agents publics formés'],['13','textes juridiques élaborés']],cards:[
-  {h:'Agriculture urbaine et périurbaine',p:'Atelier de lancement de deux projets le 18 février 2026 : agriculture urbaine inclusive et échanges commerciaux de produits d’origine animale.'},
-  {h:'Énergie solaire en zone rurale',p:'Des solutions solaires sont prévues pour les bassins de production, avec les ministères de l’Énergie et des Travaux publics.'}]}]}
+ ministere:{t:'Le Ministère',d:'Mise en œuvre de la politique du Gouvernement en matière d’agriculture, d’élevage et de développement rural, au service de la souveraineté alimentaire du Gabon.',secs:[
+  {id:'siege',t:'Siège',p:'Le siège du ministère est situé à Libreville. Le département déploie aussi des directions provinciales, notamment un chantier de construction du futur siège de Gamba, dans le département de Ndougou.',cards:[
+   {h:'Cabinet du ministre',p:'Le ministre est Pacôme Kossy, en fonction depuis février 2026.'},
+   {h:'Directions générales',p:'Le ministère s’appuie sur des directions générales spécialisées, dont la Direction générale de l’Élevage.'},
+   {h:'Organismes rattachés',p:'ADAG (Agence de Développement Agricole du Gabon), Agropag (Société agropastorale du Gabon) et ENDR (École Nationale de Développement Rural, à Oyem).'}],note:'Adresse postale, téléphone et e-mail officiels : à compléter avec les coordonnées validées du ministère.'},
+  {id:'missions',t:'Missions',p:'Le ministère conduit la relance de la production nationale et pilote la stratégie de souveraineté alimentaire. Cinq axes ont structuré ses 100 premiers jours (5 février – 15 mai 2026).',cards:[
+   {tag:'Axe 1',h:'Souveraineté alimentaire',p:'Relance de la filière avicole et préparation de l’arrêt des importations de poulet de chair.'},
+   {tag:'Axe 2',h:'Filières et transformation',p:'Plan sectoriel agricole 2026-2030 et unités locales de transformation, dont le manioc.'},
+   {tag:'Axe 3',h:'Développement rural',p:'Appui aux initiatives économiques des femmes et des jeunes en milieu rural et périurbain.'},
+   {tag:'Axe 4',h:'Santé animale',p:'Renforcement vétérinaire, biosécurité et audit des fermes avicoles prioritaires.'},
+   {tag:'Axe 5',h:'Formation et réformes',p:'Formation des producteurs et des agents publics, et chantier de réformes juridiques.'}],
+   stats:[['98 %','taux de réalisation des 100 premiers jours'],['10','projets avicoles lancés avec 5 partenaires'],['150','fermes avicoles locales retenues'],['256','producteurs formés']]}
+ ]},
+ textes:{t:'Textes juridiques',d:'Les lois, ordonnances, décrets et études qui encadrent l’action du ministère.',secs:[
+  {id:'lois',t:'Lois et arrêtés',p:'Principaux textes et réformes récents. Les archives officielles sont consultables sur la base FAOLEX.',cards:[
+   {tag:'Loi',h:'Loi n° 032/2024 du 30 janvier 2025',p:'Ratification de l’ordonnance n° 0013/PT/MAEP du 31 août 2024 créant la SAEG.'},
+   {tag:'Conseil des ministres · 26 février 2026',h:'Suppression de la SAEG, création d’Agropag',p:'Un décret supprime la SAEG, une ordonnance crée la Société agropastorale du Gabon et un décret approuve ses statuts.'},
+   {tag:'Plan',h:'POUFA',p:'Le Plan Opérationnel d’Urgence de la Filière Avicole a été adopté en Conseil des ministres le 26 février 2026.'},
+   {tag:'Réformes',h:'13 textes en préparation',p:'Foncier agricole, organisation des filières, biosécurité, financement agricole et politique semencière animale.'},
+   {tag:'Stratégie 2026-2030',h:'Chasse et commerce de viande de brousse',p:'Le Conseil des ministres a chargé les ministères sectoriels, dont l’Agriculture, de traduire la stratégie en actions concrètes.'}],link:['Consulter FAOLEX','https://faolex.fao.org']},
+  {id:'etudes',t:'Études et sondages',p:'Données et documents de référence sur lesquels s’appuie la politique agricole.',cards:[
+   {tag:'FAO · Ministère de l’Économie',h:'Enquête de Production Végétale et Animale (EPVA)',p:'L’enquête présente la place des ménages agricoles, des femmes exploitantes et des activités d’élevage dans l’économie gabonaise.'},
+   {tag:'2026-2030',h:'Plan sectoriel agricole',p:'Fondé sur le principe « Produire ce que nous mangeons », avec quatre piliers : productions végétales, animales, maraîchères et horticoles.'},
+   {tag:'Mai 2026',h:'Bilan des 100 premiers jours',p:'Rapport d’activité du ministère du 5 février au 15 mai 2026.',a:['Lire le rapport','https://directinfosgabon.com/wp-content/uploads/2026/05/Bilan-des-100-premiers-jours-2026_VF1-du-15-mai-2026.pdf']},
+   {tag:'2024',h:'Laboratoires de sols et SIG de l’ADAG',p:'Des outils destinés à optimiser la connaissance et l’utilisation des terres agricoles.'}]}
+ ]},
+ agriculture:{t:'Agriculture',d:'Produire ce que nous mangeons : cultures vivrières, maraîchage, vergers et transformation locale.',secs:[
+  {id:'secteurs',t:'Secteurs',p:'Le Plan sectoriel agricole 2026-2030 prévoit quatre agropoles régionaux et deux programmes structurants pour les fruits et le maraîchage.',cards:[
+   {h:'Manioc, maïs et soja',p:'Des coopératives sont accompagnées pour développer les unités de transformation du manioc et les cultures de maïs et de soja.'},
+   {h:'Maraîchage et horticulture',p:'Le programme « Une Commune, Une Ceinture Verte » vise le développement du maraîchage périurbain.'},
+   {h:'Vergers',p:'Le programme « Un Département, Un Verger » vise à renforcer la production fruitière.'},
+   {h:'Matériel végétal',p:'Un programme de 5 millions de plants a été présenté avec l’IITA pour soutenir la modernisation agricole.'}]},
+  {id:'concours',t:'Concours',p:'Concours et appels à candidatures ouverts par le ministère.',cards:[
+   {tag:'Formation',h:'Concours d’entrée à l’ENDR',p:'Épreuves écrites organisées simultanément dans les neuf capitales provinciales.',a:['Voir la page ENDR','#/rural/endr']},
+   {tag:'Appel à manifestation d’intérêt',h:'150 fermes avicoles locales',p:'Sélection des exploitations bénéficiaires du POUFA dans les neuf provinces.',a:['Voir la page Élevage','#/elevage/concours']}]},
+  {id:'aides',t:'Aides gouvernementales',p:'Appuis techniques, matériels et financiers aux producteurs, coopératives et jeunes entrepreneurs agricoles.',cards:[
+   {h:'Programme IBSA – PNUD',p:'Des exploitations ont reçu des équipements, des semences améliorées et des formations techniques.'},
+   {h:'Équipement des coopératives',p:'Équipements motorisés et appui à la commercialisation pour les unités de transformation du manioc.'},
+   {h:'Appui financier à l’entrepreneuriat agricole',p:'Des financements sont mobilisés pour renforcer les capacités de production des entreprises agricoles.'}],
+   note:'Attention aux fausses annonces : vérifiez toute information relative aux subventions sur les canaux officiels du ministère.'}
+ ]},
+ elevage:{t:'Élevage',d:'Relance des filières avicole, porcine et bovine, appui aux éleveurs et renforcement de la santé animale.',secs:[
+  {id:'secteurs',t:'Secteurs',p:'Le Gabon prévoit l’arrêt des importations de poulet de chair à compter du 1er janvier 2027.',cards:[
+   {tag:'Avicole',h:'Poulet de chair',p:'Des projets structurants visent à développer la production locale et à renforcer l’autonomie de la filière.'},
+   {tag:'Porcin',h:'Filière porcine',p:'Un projet vise à structurer la production, la transformation et la distribution de viande porcine.'},
+   {tag:'Bovin',h:'Cheptel bovin',p:'Des initiatives de relance de la filière bovine sont engagées, notamment autour du ranch de Ndendé.'},
+   {tag:'Santé animale',h:'Vétérinaires et biosécurité',p:'Renforcement de l’encadrement vétérinaire, de la biosécurité et du suivi des fermes avicoles.'}]},
+  {id:'concours',t:'Concours et appels',p:'L’appel à manifestation d’intérêt du POUFA a permis de retenir des fermes avicoles locales dans les neuf provinces.',cards:[
+   {tag:'Appel à manifestation d’intérêt',h:'Sélection des fermes',p:'Le programme vise à faire émerger des exploitations nationales capables de répondre à la demande locale.',a:['Lire une annonce','https://fr.allafrica.com/stories/202603190424.html']}]},
+  {id:'aides',t:'Aides gouvernementales',p:'Les fermes sélectionnées peuvent bénéficier d’un accompagnement de l’État.',cards:[
+   {h:'Bâtiments d’élevage',p:'Construction ou extension de bâtiments modernes pour améliorer les capacités de production.'},
+   {h:'Kits vétérinaires',p:'Distribution de kits vétérinaires aux éleveurs pour renforcer la prévention sanitaire.'},
+   {h:'Intrants et poussins',p:'Approvisionnement des exploitations en intrants et en poussins pour soutenir la production nationale.'}]}
+ ]},
+ rural:{t:'Développement rural',d:'Former, équiper et accompagner les femmes, les jeunes et les coopératives du monde rural.',secs:[
+  {id:'endr',t:'École Nationale de Développement Rural',p:'L’ENDR, située à Oyem, forme aux métiers de l’agriculture et de l’entrepreneuriat agricole. Son concours d’entrée se déroule simultanément dans les neuf capitales provinciales.',cards:[
+   {h:'Admission',p:'Concours écrit national, avec une exigence de transparence dans l’évaluation.'},
+   {h:'Formation',p:'Préparation des apprenants aux métiers agricoles et aux activités économiques en milieu rural.'},
+   {h:'Parité',p:'Encourager les jeunes femmes à s’orienter vers les métiers agricoles et ruraux.'}]},
+  {id:'avances',t:'Avancées',p:'Résultats des 100 premiers jours et chantiers en cours.',stats:[['97','exploitations accompagnées via IBSA'],['256','producteurs formés'],['72','agents publics formés'],['13','textes juridiques élaborés']],cards:[
+   {h:'Agriculture urbaine et périurbaine',p:'Des projets soutiennent l’agriculture urbaine inclusive et les échanges commerciaux de produits d’origine animale.'},
+   {h:'Énergie solaire en zone rurale',p:'Des solutions solaires sont envisagées pour les bassins de production, en lien avec les ministères concernés.'}]}
+ ]}
 };
+
 const NAV=[['/','Accueil'],['/ministere','Ministère'],['/textes','Textes juridiques'],['/agriculture','Agriculture'],['/elevage','Élevage'],['/rural','Développement rural']];
 const DOM=[
- {k:'Élevage',h:'Filière avicole',p:'Cap sur l’arrêt des importations de poulet en 2027',u:'/elevage',img:'https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1'},
- {k:'Agriculture',h:'Cultures et maraîchage',p:'Manioc, maïs, vergers et ceintures vertes',u:'/agriculture',img:'https://pouvoirsafrique.com/uploads/imported_images/uploads/2018/05/agri-jeune-africain-1.jpg'},
- {k:'Développement rural',h:'École Nationale de Développement Rural',p:'Oyem, concours dans les neuf provinces',u:'/rural/endr',img:'https://union.sonapresse.com/sites/default/files/articles/Agriculture-Lambarene-Gabon-Lunion.webp'},
- {k:'Textes juridiques',h:'Lois et réformes',p:'Agropag, POUFA et 13 textes en préparation',u:'/textes',img:'https://gabon.un.org/sites/default/files/styles/hero_header_2xl_1x/public/2025-05/_MG_0009%20%281%29.jpg?itok=D-O41XcN'}];
+ {k:'Agriculture',h:'Cultures et maraîchage',p:'Manioc, maïs, vergers et ceintures vertes',u:'/agriculture',img:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1000&q=85'},
+ {k:'Élevage',h:'Filière avicole',p:'Développer la production animale locale',u:'/elevage',img:'https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=1000&q=85'},
+ {k:'Développement rural',h:'Formation et monde rural',p:'Former et accompagner les acteurs ruraux',u:'/rural/endr',img:'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1000&q=85'},
+ {k:'Textes juridiques',h:'Lois et réformes',p:'Comprendre le cadre réglementaire agricole',u:'/textes',img:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1000&q=85'}
+];
+const PAGE_VISUALS={
+ ministere:{siege:'https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600&q=85',missions:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&q=85'},
+ textes:{lois:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1600&q=85',etudes:'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=85'},
+ agriculture:{secteurs:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&q=85',concours:'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600&q=85',aides:'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600&q=85'},
+ elevage:{secteurs:'https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=1600&q=85',concours:'https://images.unsplash.com/photo-1516467508483-a7212f2a9b9e?w=1600&q=85',aides:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&q=85'},
+ rural:{endr:'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=85',avances:'https://images.unsplash.com/photo-1499529140924-76a4b6c5a1d5?w=1600&q=85'}
+};
 
-/* ---------- Rendu ---------- */
-const $=s=>document.querySelector(s), app=$('#app'), nav=$('#nav');
-const e=s=>s;
-nav.innerHTML=NAV.map(([u,t])=>`<a href="#${u}" data-u="${u}">${t}</a>`).join('');
-const link=(a,x)=>a?`<a href="${a[1]}"${a[1].startsWith('http')?' target="_blank" rel="noopener"':''}>${a[0]}${ARROW}</a>`:'';
+const $=s=>document.querySelector(s),app=$('#app'),nav=$('#nav');
+nav.innerHTML=NAV.map(([url,label])=>`<a href="#${url}" data-u="${url}">${label}</a>`).join('');
+function link(a){return a?`<a href="${a[1]}"${a[1].startsWith('http')?' target="_blank" rel="noopener"':''}>${a[0]} ${ARROW}</a>`:''}
 
 function home(){
- const f=NEWS[0],rest=NEWS.slice(1);
+ const featured=NEWS[0],rest=NEWS.slice(1);
  app.innerHTML=`
- <div class="w"><div class="hero">
-  <div><h1>Cultiver la souveraineté alimentaire du <span>Gabon</span></h1>
-  <p>Agriculture, élevage et développement rural : découvrez les actions, les aides et les textes du ministère pour produire ce que nous mangeons.</p>
-  <a class="btn" href="#/ministere/missions">Nos missions</a></div>
-  <div class="tiles"><img class="ph" src="https://pouvoirsafrique.com/uploads/imported_images/uploads/2018/05/agri-jeune-africain-1.jpg" alt=""><img class="ph" src="https://union.sonapresse.com/sites/default/files/articles/Agriculture-Lambarene-Gabon-Lunion.webp" alt=""><img class="ph" src="https://gabon.un.org/sites/default/files/styles/hero_header_2xl_1x/public/2025-05/_MG_0009%20%281%29.jpg?itok=D-O41XcN" alt=""></div></div>
- <section class="s"><div class="sh"><h2>Nos domaines d’action</h2></div>
-  <div class="tabs" id="tb">${['Tout','Agriculture','Élevage','Développement rural','Textes juridiques'].map((t,i)=>`<button class="${i?'':'on'}">${t}</button>`).join('')}</div>
-  <div class="g4" id="dm"></div>
-  <div style="text-align:center;margin-top:24px"><a class="btn o" href="#/agriculture">Explorer les rubriques</a></div></section>
- <section class="s"><div class="sh"><h2>Dernières actualités</h2><a class="btn o" href="#/rural/avances">Voir les avancées</a></div>
-  <div class="news"><a class="feat" href="${f.u}" target="_blank" rel="noopener"><img class="ph" src="https://i0.wp.com/directinfosgabon.com/wp-content/uploads/2025/06/agro1.jpg?fit=2048%2C1365&ssl=1" alt="Élevage avicole au Gabon"><div class="cat">${f.c}</div><h3>${f.t}</h3><p>${f.p}</p><div class="meta">${f.d}</div></a>
-  <div class="side">${rest.map(n=>`<a class="it" href="${n.u}" target="_blank" rel="noopener"><img class="ph" src="${n.img}" alt="${n.t}"><div><div class="cat">${n.c}</div><h3>${n.t}</h3><div class="meta">${n.d}</div></div></a>`).join('')}</div></div></section>
- <section class="s"><div class="sh"><h2>Les 100 premiers jours en chiffres</h2></div>
-  <div class="hl"><div class="quote"><div class="who"><img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__8f40eea4-0cd8-40eb-92b7-efc7ea558c6b_phprFmVXP-300x235.jpg" alt="Portrait du ministre Pacôme Kossy"><div><b>Plan Sectoriel Agricole</b><div class="meta">2026-2030</div></div></div>
-   <div class="stars" aria-label="5 étoiles">${STAR.repeat(5)}</div><h3>98 % de réalisation</h3><p style="font-size:.85rem;margin:8px 0 16px">Dix projets avicoles lancés, 150 fermes retenues, 256 producteurs formés et 13 textes juridiques élaborés entre le 5 février et le 15 mai 2026.</p><a class="btn o" href="#/rural/avances">Voir toutes les avancées</a></div>
-  <img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__0c3935a9-1da1-48ca-a140-9fa38f7ab589_php6jISUC.jpg" alt="Visite de terrain agricole à Cocobeach"><div class="play"><img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__316295ae-fcd1-4082-b590-0eb1b6ecc046_phpDrwD8L.jpg" alt="Séance de formation agricole au Gabon"><span class="pb"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></span></div></div></section></div>`;
+ <div class="w">
+  <div class="hero">
+   <div>
+    <div class="eyebrow">République gabonaise · Service public</div>
+    <h1>Cultiver la souveraineté alimentaire du <span>Gabon</span></h1>
+    <p>Agriculture, élevage et développement rural : découvrez les actions, les programmes, les aides et les textes du ministère pour produire ce que nous mangeons.</p>
+    <a class="btn" href="#/ministere/missions">Découvrir nos missions</a>
+   </div>
+   <div class="tiles">
+    <img class="ph" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=85" alt="Paysage de cultures agricoles" fetchpriority="high">
+    <img class="ph" src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=900&q=85" alt="Élevage de volailles">
+    <img class="ph" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&q=85" alt="Récolte de produits agricoles">
+   </div>
+  </div>
+
+  <section class="s">
+   <div class="sh"><h2>Nos domaines d’action</h2><a class="btn o" href="#/ministere">Découvrir le ministère</a></div>
+   <div class="tabs" id="tb">${['Tout','Agriculture','Élevage','Développement rural','Textes juridiques'].map((t,i)=>`<button class="${i===0?'on':''}" type="button">${t}</button>`).join('')}</div>
+   <div class="g4" id="dm"></div>
+  </section>
+
+  <section class="s">
+   <div class="sh"><h2>Dernières actualités</h2><a class="btn o" href="#/rural/avances">Voir les avancées</a></div>
+   <div class="news">
+    <a class="feat" href="${featured.u}" target="_blank" rel="noopener">
+     <img class="ph" src="${featured.img}" alt="${featured.t}" loading="lazy">
+     <div class="cat">${featured.c}</div><h3>${featured.t}</h3><p>${featured.p}</p><div class="meta">${featured.d}</div>
+    </a>
+    <div class="side">${rest.map(n=>`
+     <a class="it" href="${n.u}" target="_blank" rel="noopener">
+      <img class="ph" src="${n.img}" alt="${n.t}" loading="lazy">
+      <div><div class="cat">${n.c}</div><h3>${n.t}</h3><div class="meta">${n.d}</div></div>
+     </a>`).join('')}</div>
+   </div>
+  </section>
+
+  <section class="s">
+   <div class="sh"><h2>Les 100 premiers jours en chiffres</h2></div>
+   <div class="hl">
+    <div class="quote">
+     <div class="who"><img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__8f40eea4-0cd8-40eb-92b7-efc7ea558c6b_phprFmVXP-300x235.jpg" alt="Portrait du ministre" loading="lazy"><div><b>Plan sectoriel agricole</b><div class="meta">2026-2030</div></div></div>
+     <h3>98 % de réalisation</h3>
+     <p>Dix projets avicoles lancés, 150 fermes retenues, 256 producteurs formés et 13 textes juridiques élaborés entre le 5 février et le 15 mai 2026.</p>
+     <a class="btn o" href="#/rural/avances">Voir les avancées</a>
+    </div>
+    <img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__0c3935a9-1da1-48ca-a140-9fa38f7ab589_php6jISUC.jpg" alt="Visite de terrain agricole au Gabon" loading="lazy">
+    <div class="play"><img class="ph" src="https://agriculture.gouv.ga/wp-content/uploads/2026/11/likia_media__316295ae-fcd1-4082-b590-0eb1b6ecc046_phpDrwD8L.jpg" alt="Formation agricole au Gabon" loading="lazy"><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></span></div>
+   </div>
+  </section>
+ </div>`;
+
  const dm=$('#dm');
- const draw=k=>{dm.innerHTML=DOM.filter(d=>k==='Tout'||d.k===k).map(d=>`<a class="dest" href="#${d.u}"><img class="ph" src="${d.img}" alt="${d.h}"><h3>${d.h}</h3><p>${d.p}</p></a>`).join('')};
+ function draw(category){
+  dm.innerHTML=DOM.filter(d=>category==='Tout'||d.k===category).map(d=>`
+   <a class="dest" href="#${d.u}">
+    <img class="ph" src="${d.img}" alt="${d.h}" loading="lazy">
+    <h3>${d.h}</h3><p>${d.p}</p>
+   </a>`).join('');
+ }
  draw('Tout');
- $('#tb').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;$('#tb .on').classList.remove('on');b.classList.add('on');draw(b.textContent)};
+ $('#tb').addEventListener('click',ev=>{
+  const button=ev.target.closest('button');if(!button)return;
+  $('#tb .on')?.classList.remove('on');button.classList.add('on');draw(button.textContent);
+ });
 }
 
-function page(key,sec){
- const p=PAGES[key];
- app.innerHTML=`<div class="w"><div class="ph-head"><h1>${p.t}</h1><p>${p.d}</p>
- <div class="pills">${p.secs.map(s=>`<a href="#/${key}/${s.id}">${s.t}</a>`).join('')}</div></div>
- ${p.secs.map(s=>`<section class="sec" id="${s.id}"><h2>${s.t}</h2><p>${s.p}</p>
-  ${s.stats?`<div class="g4" style="margin-bottom:18px">${s.stats.map(x=>`<div class="card stat"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>`:''}
-  <div class="g3${(s.cards||[]).length<4?' static':''}">${(s.cards||[]).map(c=>`<div class="card">${c.tag?`<div class="tag">${c.tag}</div>`:''}<h3>${c.h}</h3><p>${c.p}</p>${link(c.a)}</div>`).join('')}</div>
-  ${s.note?`<div class="note">${s.note}</div>`:''}
-  ${s.link?`<p style="margin-top:16px"><a class="btn o" href="${s.link[1]}" target="_blank" rel="noopener">${s.link[0]}</a></p>`:''}</section>`).join('')}</div>`;
- if(sec){const el=document.getElementById(sec);if(el)setTimeout(()=>el.scrollIntoView(),30)}
+function page(key,section){
+ const p=PAGES[key];if(!p)return;
+ app.innerHTML=`<div class="w">
+  <div class="ph-head">
+   <div class="eyebrow">Ministère de l’Agriculture · Gabon</div>
+   <h1>${p.t}</h1><p>${p.d}</p>
+   <div class="pills">${p.secs.map(s=>`<a href="#/${key}/${s.id}">${s.t}</a>`).join('')}</div>
+  </div>
+  ${p.secs.map(s=>{
+   const visual=PAGE_VISUALS[key]?.[s.id];
+   return `<section class="sec" id="${s.id}">
+    <h2>${s.t}</h2><p>${s.p}</p>
+    ${visual?`<div class="section-visual"><img src="${visual}" alt="${s.t}" loading="lazy"><span>${s.t}</span></div>`:''}
+    ${s.stats?`<div class="g4" style="margin-bottom:18px">${s.stats.map(x=>`<div class="card stat"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>`:''}
+    <div class="g3 ${(s.cards||[]).length<4?'static':''}">
+     ${(s.cards||[]).map(c=>`<article class="card">${c.tag?`<div class="tag">${c.tag}</div>`:''}<h3>${c.h}</h3><p>${c.p}</p>${link(c.a)}</article>`).join('')}
+    </div>
+    ${s.note?`<div class="note">${s.note}</div>`:''}
+    ${s.link?`<p style="margin-top:16px"><a class="btn o" href="${s.link[1]}" target="_blank" rel="noopener">${s.link[0]}</a></p>`:''}
+   </section>`;
+  }).join('')}
+ </div>`;
+ if(section){
+  const el=document.getElementById(section);
+  if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),40);
+ }
 }
 
 function route(){
- const [,k,s]=(location.hash.slice(1)||'/').split('/');
- if(!k){home();}else if(PAGES[k]){page(k,s);}else{location.hash='#/';return}
- if(!s)window.scrollTo(0,0);
- nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.u==='/'+(k||'')||(!k&&a.dataset.u==='/')));
- nav.classList.remove('open');$('#bg').setAttribute('aria-expanded',false);
+ const parts=(location.hash.slice(1)||'/').split('/');
+ const key=parts[1],section=parts[2];
+ if(!key)home();
+ else if(PAGES[key])page(key,section);
+ else{location.hash='#/';return}
+ if(!section)window.scrollTo({top:0,behavior:'smooth'});
+ nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.u==='/'+(key||'')));
+ nav.classList.remove('open');$('#bg').setAttribute('aria-expanded','false');
 }
-addEventListener('hashchange',route);route();
+window.addEventListener('hashchange',route);route();
 
-/* Menu mobile, recherche, newsletter */
-$('#bg').onclick=()=>{const o=nav.classList.toggle('open');$('#bg').setAttribute('aria-expanded',o)};
-$('#sb').onclick=()=>{$('#sr').classList.toggle('open');$('#si').focus()};
+$('#bg').addEventListener('click',()=>{
+ const open=nav.classList.toggle('open');$('#bg').setAttribute('aria-expanded',String(open));
+});
+$('#sb').addEventListener('click',()=>{
+ $('#sr').classList.toggle('open');
+ if($('#sr').classList.contains('open'))$('#si').focus();
+});
 $('#si').addEventListener('keydown',ev=>{
  if(ev.key!=='Enter')return;
- const q=ev.target.value.trim().toLowerCase();if(!q)return;
- for(const k in PAGES)for(const s of PAGES[k].secs){
-  const txt=(s.t+s.p+(s.cards||[]).map(c=>c.h+c.p).join('')).toLowerCase();
-  if(txt.includes(q)){location.hash=`#/${k}/${s.id}`;$('#sr').classList.remove('open');return}
+ const q=ev.target.value.trim().toLocaleLowerCase('fr');
+ if(!q)return;
+ for(const key in PAGES){
+  for(const section of PAGES[key].secs){
+   const content=(section.t+' '+section.p+' '+(section.cards||[]).map(c=>c.h+' '+c.p).join(' ')).toLocaleLowerCase('fr');
+   if(content.includes(q)){
+    location.hash=`#/${key}/${section.id}`;$('#sr').classList.remove('open');return;
+   }
+  }
  }
  ev.target.value='';ev.target.placeholder='Aucun résultat. Essayez un autre mot.';
 });
-$('#nlf').onsubmit=ev=>{ev.preventDefault();$('#nlm').textContent='Merci ! Votre inscription est enregistrée (démonstration).';ev.target.reset()};
+$('#nlf').addEventListener('submit',ev=>{
+ ev.preventDefault();
+ $('#nlm').textContent='Merci ! Cette inscription est une démonstration : aucun envoi réel n’est effectué.';
+ ev.target.reset();
+});
 
-
-// Masque proprement les images manquantes (les fichiers du dossier assets restent nécessaires).
-document.addEventListener('error', event => {
-  const img = event.target;
-  if (img && img.tagName === 'IMG') {
-    img.classList.add('image-missing');
-    img.removeAttribute('src');
-  }
-}, true);
-
+/* Masquage élégant des images indisponibles */
+document.addEventListener('error',ev=>{
+ const img=ev.target;
+ if(img?.tagName==='IMG'){
+  img.style.visibility='hidden';
+  img.alt='Image indisponible';
+ }
+},true);
 </script>
 </body>
 </html>
